@@ -81,4 +81,16 @@ A good description of skills related to her weakness.
 You wanted to stick with designing more, which is the good part, and be open to new skills.
 
 
+WHAT'S GOOD
+Confidence
+Communication skills
+Adaptability to new technologies
+Capability to switch careers
+Clarity of goal
+
+WHAT I NEED TO WORK ON
+To consider if i need to be upfront about my preference for a job/skill/technology
+Need to be open to new skills
+Re-look at the way weakness in convayed
+
 
