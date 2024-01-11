@@ -2,3 +2,6 @@
 * [Link to Wiki](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-pmenezes3094/wiki)
 * [Link to Cpanel](https://lab.imgd.ca:2083/logout/?locale=en)
 * [Link to Domain](https://dgl409.pmenezes.imgd.ca/)
+* [Link to Trello](https://trello.com/b/2Curl1bK/my-trello-board)
+* [Link to TeamGantt](https://app.teamgantt.com/projects/new)
+* [Link to Toggl]()
