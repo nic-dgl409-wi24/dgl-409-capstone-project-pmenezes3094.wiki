@@ -23,3 +23,9 @@ https://www.kijiji.ca/
 https://www.simplyhired.ca/
 https://www.glassdoor.ca/Jobs/Glassdoor-Jobs-E100431.htm?
 https://comoxvalley.craigslist.org/
+https://www.techcareers.com/
+https://ca.indeed.com/
+https://www.dice.com/
+https://github.com/about/careers
+
+PREFERRED JOB : https://www.careerbeacon.com/en/job-9/697710/aot-technologies/sr-service-designer-ux-designer/victoria-bc
