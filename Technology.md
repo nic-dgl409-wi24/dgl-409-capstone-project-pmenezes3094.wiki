@@ -4,4 +4,4 @@
 * [Link to Domain](https://dgl409.pmenezes.imgd.ca/)
 * [Link to Trello](https://trello.com/b/2Curl1bK/my-trello-board)
 * [Link to TeamGantt](https://app.teamgantt.com/projects/new)
-* [Link to Toggl]()
+* [Link to Toggl](https://track.toggl.com/timer)
