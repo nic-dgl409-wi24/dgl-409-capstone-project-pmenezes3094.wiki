@@ -21,3 +21,16 @@ HOW MIGHT WE ACTIONS?
 8. How might we work towards trust and data privacy and security?
 9. How might we make it easier for users to find their thoughts in one place?
 10. How might we make sense of the data and make it more useful for the user?
+
+
+IDEATION REVISION EXERCISE
+
+During Ideation Revision I patterned up with Janelle to work towards  into a more defined idea of her vision.
+The idea that Janelle had for her project was creating a tutorial like website that would allow novice designers to learn about the UX design process.
+Through our conversation we realised that the vision isn’t really a set-by step tutorial website but more of a exploratory site to learn about the stages of UX design and make the true nature of UX design process stand-out.
+I mentioned the follow pointers.
+1.	UX research while widely accepted as a linear process, in reality doesn’t follow a fixed one follow after the other module approach and it more iterative and chaotic in the real world.
+2.	Learning UX can never be an alone process but more of needs to be worked and learn while part of a group
+3.	While there are some really good resources such as Interaction design foundation and service design tools, what doesn’t really exist is information on how to build the UX designer problem identification and solving mindset lack of acess to real mentors.
+
+Moreover my understanding was that Janelle has an interesting way to layout this information that isn’t traditional. Which makes her idea unique on its own.
