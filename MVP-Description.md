@@ -66,25 +66,6 @@ The main problem addressed by Project Abundance is the inefficiency of existing 
 ## DATA MODEL
 ![image](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-pmenezes3094/assets/113142516/e9912cfb-0326-4c92-bed3-63e2baed3384)
 
-```mermaid
-erDiagram
-    USER ||--o{ DATA : "adds/uploads/retrieves"
-    USER {
-        Int user_id PK
-        Char user_firstName
-        Char user_lastName
-        Varchar user_username
-        Varchar user_email
-        Varchar user_password
-    }
-    DATA {
-        Int data_id PK
-        Char user_id FK
-        Enum data_type
-        Varchar data_content
-        Date data_timestamp
-        Varchar data_tag
-    }
 ## TECH STACK
 
 ### Hardware
