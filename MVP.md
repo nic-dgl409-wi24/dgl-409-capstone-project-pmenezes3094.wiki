@@ -21,9 +21,7 @@ Suggestions include a Contextual Content Aggregator, Virtual Knowledge Assistant
 Project Abundance boasts innovative features and a user-friendly interface but faces challenges like a learning curve and dependency on technology.
 
 **Opportunities and Threats:**  
-Opportunities include market growt
-[priya-mvp-document.pdf](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-pmenezes3094/files/14273164/priya-mvp-document.pdf)
-h and technological advancements, while threats include competition and regulatory compliance challenges.
+Opportunities include market growth and technological advancements, while threats include competition and regulatory compliance challenges.
 
 **Tech Stack:**  
 Hardware, software programs, SaaS, cloud services, and technologies used for development and testing.
