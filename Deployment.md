@@ -44,3 +44,5 @@ The hosting platform chosen for this project is the AWS server provided by my co
   - **Solution:** Fixing in progress.
 
 **Supporting Heatmaps for the Issues Attached.**
+![image](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-pmenezes3094/assets/113142516/aa2e42f8-59fe-49ec-af40-c0896227671e)
+
